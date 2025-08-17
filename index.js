@@ -199,6 +199,4 @@ async function run() {
   }
 }
 run().catch(console.dir);
-app.listen(port, () => {
-  console.log(`on port ${port}`);
-});
+module.exports = app;
